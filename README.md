@@ -1,78 +1,117 @@
 # THE UNFOLDING
 
-A browser-based dark-fantasy 2.5D action roguelite. Explore the structure, survive nine waves, defeat its guardians and choose how your character evolves.
+> **An expedition into the unknown.**
 
-## Run locally
+**The Unfolding** is a browser-based dark-fantasy 2.5D action roguelite. Enter an impossible structure that has appeared across civilizations under countless names. Fight through its shifting arenas, survive nine waves, defeat its guardians, and shape your build as the expedition deepens.
 
-1. Extract the project.
-2. Open the folder in VS Code.
-3. Start **Live Server** (or any static HTTP server) from `index.html`.
-4. Open the local URL in a modern desktop browser.
+**Play:** [Open The Unfolding](https://finn-arc.github.io/unfolding/)  
+**Repository:** [Finn-arc/unfolding](https://github.com/Finn-arc/unfolding)
 
-The game uses Phaser 3.90 from jsDelivr, so an internet connection is required when the browser first loads the game. Character sprites and sound effects are generated in the game code; no separate asset download is needed.
+---
+
+## The premise
+
+Across different ages, different worlds have discovered the same impossible structure. Some called it a palace. Others called it a sanctuary, a prison, a machine, or a passage.
+
+It changes. It remembers. It draws things in.
+
+But is it preserving the worlds it has absorbed — or slowly consuming them?
+
+You are here to find out.
+
+## Features
+
+- **Fast, aggressive combat** — close the distance, read enemy attacks, dodge, and strike.
+- **Nine-wave expedition** — fight through escalating encounters and face a guardian every three waves.
+- **Shifting arenas** — the structure changes the space around you as the run progresses.
+- **Distinct guardians** — confront powerful bosses with different combat styles.
+- **Build choices** — collect rewards and choose upgrades that shape your run.
+- **Two ultimate styles** — switch between Burst and Beam, then hold to align and release to fire.
+- **Keyboard, mouse, and controller support.**
+- **Browser-native audio** — ambient atmosphere and combat effects generated with Web Audio.
 
 ## Controls
 
-### Keyboard + mouse
-- WASD / Arrow keys: move
-- Space: dodge
-- Shift: jump
-- Left mouse: melee attack and aim
-- F: three-hit light combo
-- Q: consume a Vitality Flask
-- Hold E, aim, release: fire ultimate
-- T: switch Burst / Beam ultimate
-- 1 / 2 / 3: melee range
-- Right mouse: cycle melee range
-- M: toggle sound
-- Esc: return to the Threshold
+### Keyboard and mouse
+
+| Input | Action |
+| --- | --- |
+| WASD / Arrow keys | Move |
+| Space | Dodge |
+| Shift | Jump |
+| Left mouse button | Melee attack and aim |
+| F | Three-hit light combo |
+| Q | Use a Vitality Flask |
+| Hold E, aim, release | Align and fire ultimate |
+| T | Switch Burst / Beam |
+| 1 / 2 / 3 | Select melee range |
+| Right mouse button | Cycle melee range |
+| M | Toggle sound |
+| Esc | Return to the Threshold |
 
 ### Controller
-- Left stick: move
-- Right stick: aim
-- A / Cross: dodge
-- X / Square: jump
-- R1 / RB: melee attack
-- L1 / LB: change range
-- L2 / LT: hold to align Burst, release to fire
-- R2 / RT: hold to align Beam, release to fire
-- B / Circle: heal
-- R3: light combo
 
-Controller bindings can be changed from Controller Settings in the menu.
+| Input | Action |
+| --- | --- |
+| Left stick | Move |
+| Right stick | Aim |
+| A / Cross | Dodge |
+| X / Square | Jump |
+| R1 / RB | Melee attack |
+| L1 / LB | Change melee range |
+| L2 / LT | Align Burst |
+| R2 / RT | Align Beam |
+| B / Circle | Heal |
+| R3 | Light combo |
 
-## Deployment (GitHub Pages)
+Controller bindings can also be changed from **Controller Settings** in the menu. Connect your controller before entering the game.
 
-This is a static website; no backend or build step is required.
+## Play locally
 
-1. Create a GitHub repository (for example `the-unfolding`).
-2. Upload the contents of this folder to the repository root (make sure `index.html` is at the root).
-3. In GitHub, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`, then Save.
-6. Wait for the Pages deployment to finish. Your public URL will be shown in the Pages section, usually `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
+The project is a static web game. No backend or build step is required.
 
-The game can then be opened from any modern desktop browser at that URL. For controller support, use a browser with Gamepad API support (Chrome, Edge or Firefox) and connect the controller before entering the game. Fullscreen must be initiated by a user action, as required by browsers.
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
+3. Start a local static server (for example, the **Live Server** extension).
+4. Open the local URL in a modern desktop browser.
+
+Phaser 3.90 is loaded from the jsDelivr CDN, so an internet connection is required when the game loads.
+
+## Deploy with GitHub Pages
+
+1. Keep `index.html` in the repository root.
+2. Open **Settings → Pages** in the GitHub repository.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose the `main` branch and `/(root)`.
+5. Save, then wait for the Pages deployment to complete.
+
+The public URL for this repository is:
+
+**https://finn-arc.github.io/unfolding/**
 
 ## Project structure
 
 ```text
-the-unfolding-game/
+.
 ├── index.html
 ├── style.css
-├── README.md
+├── favicon.svg
 ├── .nojekyll
 └── src/
     └── main.js
 ```
 
-## Notes
+## Technical notes
 
-- Phaser is loaded from jsDelivr CDN.
-- Pixel-art character sprites are procedurally drawn at runtime.
-- Ambient drone and combat sound effects are synthesized with Web Audio after the first user interaction.
-- Progression shards and controller bindings are stored in browser local storage.
+- **Engine:** Phaser 3.90
+- **Platform:** HTML, CSS, JavaScript
+- **Rendering:** Browser canvas
+- **Audio:** Web Audio API
+- **Persistence:** Browser local storage
+- **Hosting:** GitHub Pages
 
+Audio begins after the first user interaction, in accordance with browser autoplay policies. Press **M** to mute or unmute during a run.
 
-### Audio
-The game generates its ambient soundtrack and combat sound effects in the browser using Web Audio. Audio starts after the first click or key press (browser autoplay policy). Press **M** during a run to mute/unmute.
+---
+
+*Step inside. The structure is waiting.*
