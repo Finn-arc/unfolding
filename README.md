@@ -89,17 +89,13 @@ The public URL for this repository is:
 
 **https://finn-arc.github.io/unfolding/**
 
-## Project structure
+## Codebase
 
-```text
-.
-├── index.html
-├── style.css
-├── favicon.svg
-├── .nojekyll
-└── src/
-    └── main.js
-```
+The game logic lives in a single JavaScript source file:
+
+- **`src/main.js`** — the main game code, including scenes, combat, enemies, bosses, progression, controls, and audio.
+
+The remaining root files are the lightweight browser entry point and page styling/assets. There is no separate backend, package setup, or multi-module source tree.
 
 ## Technical notes
 
@@ -111,6 +107,14 @@ The public URL for this repository is:
 - **Hosting:** GitHub Pages
 
 Audio begins after the first user interaction, in accordance with browser autoplay policies. Press **M** to mute or unmute during a run.
+
+---
+
+## One question from development
+
+*What if dodges had no cooldown?*
+
+Crazy. It would have been.
 
 ---
 
